@@ -129,35 +129,3 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
-/* Research updates */
-.new-papers {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px; margin:0 18px 18px}
-.new-papers article, .report-paper, .benchmark-paper {border-top:1px solid #cbd7e0; padding-top:17px; scroll-margin-top:16px}
-.new-papers article {display:flex; flex-direction:column}
-.new-papers h3, .report-paper h3, .benchmark-paper h3 {margin:5px 0 0; line-height:1.26}
-article h3 a {font-size:17px}
-article p {line-height:1.52; margin:9px 0}
-article .authors {color:#4d5760; font-size:13px}
-article .authors strong {color:#1b252b; font-size:inherit}
-.publication-label {font-weight:bold; font-size:12px; color:#485a6c; letter-spacing:.045em}
-article .resources {margin-top:auto; padding-top:4px; line-height:1.8}
-.benchmark-paper, .report-paper {margin:22px 18px 26px}
-.bench-wrap {overflow-x:auto}
-.bench {width:100%; max-width:670px; border-collapse:collapse; font-variant-numeric:tabular-nums}
-.bench caption {color:#536273; text-align:left; font-size:13px; padding:8px 0}
-.bench th, .bench td {font-size:13px; padding:6px 10px; text-align:right; border-bottom:1px solid #dce4ea}
-.bench thead {background:#f0f5fa}
-.bench th:first-child {text-align:left}
-.bench tbody th {font-weight:400}
-.bench-note {font-size:12px; color:#4e5966}
-@media (max-width:680px) {
-  .new-papers {grid-template-columns:1fr; gap:14px; margin:0 6px 18px}
-  .profile-bio, .profile-photo {display:block; width:100% !important; max-width:none !important; box-sizing:border-box}
-  .profile-photo {text-align:center}
-  .profile-photo img {max-width:240px !important}
-  .benchmark-paper, .report-paper {margin:16px 6px}
-  .bench th, .bench td {padding:5px 3px; font-size:12px}
-  .profile-bio p, .profile-bio li {line-height:1.4}
-  .profile-bio li {margin-bottom:5px}
-  body > table {table-layout:fixed}
-  td {overflow-wrap:anywhere}
-}
